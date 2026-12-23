@@ -1,0 +1,6 @@
+{
+  "name": "Camp Libra — USTP Campus Library System",
+  "description": "Campus Library Book Borrowing & Inventory Management System for USTP CDO Main Library.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
